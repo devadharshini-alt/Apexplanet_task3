@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+
+# Large dataset
+data/raw/final_supermarket_dataset.csv
